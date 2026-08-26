@@ -1,6 +1,6 @@
 SRC:= $(wildcard *.c)
 OBJ:=$(patsubst %.c,%.o,$(SRC))
-lexer.out:$(OBJ)
+apc.out:$(OBJ)
 	gcc -o $@ $(OBJ) -Wall
 
 clear:
